@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+
+<channel>
+
+<title>Noticias de Música</title>
+<link>https://musicarodriguez.com</link>
+<description>Canal RSS con noticias actuales sobre la música de los mejores artistas actuales.</description>
+<copyright>2026 Music News</copyright>
+
+<item>
+<title>Nuevo Albúm del cantante de reggaeton Raul Clyde</title>
+<link>https://musicarodriguez.com/album-raul-clyde</link>
+<description>El cantante de reggaeton Raul Clyde nos sorprendió este viernes 13 de marzo con su nuevo álbum "El Vendedor de Rosas" con colaboraciones como la de Max Santos, Maig, SAIKO, Frozt, Raidi, Gloosito y ladiferencia2006.</description>
+<author>David Rodríguez</author>
+<category>Nuevos Albumes</category>
+<pubDate>Sábado, 14 Mar 2026</pubDate>
+</item>
+
+<item>
+<title>Nueva canción del productor Kiid Favelas</title>
+<link>https://musicarodriguez.com/cancion-kiid-favelas</link>
+<description>Hoy día 13 de marzo el productor Kiid Favelas ha subido una canción con los cantantes GlorySixVain y l0rna llamada "Cuestion de Dos". </description>
+<author>Diego Sánchez</author>
+<category>Nuevos Singles</category>
+<pubDate>Viernes, 13 Mar 2026</pubDate>
+</item>
+
+<item>
+<title>SAIKO nos trae de vuelta el reggaeton de antes</title>
+<link>https://musicarodriguez.com/saiko-reggaeton</link>
+<description>El cantante granaino SAIKO esta trayendo de vuelta el reggaeton de antes que nació en Puerto Rico con sus últimos temas como "Dios los Bendiga" con Tito el Bambino y "FLAITEERA" con SINAKA, Kennat y Benja Valencia.</description>
+<author>Pablo Hidalgo</author>
+<category>Reggaeton de antes</category>
+<pubDate>Domingo, 15 Mar 2026</pubDate>
+</item>
+
+<item>
+<title>Nuevo Albúm de Kris R</title>
+<link>https://musicarodriguez.com/album-krisr</link>
+<description>El cantante Colombiano Kris R nos trajo este 13 de marzo su nuevo álbum "EL TRAP DE KOLOMBIA" con colaboraciones como Darell, Myke Towers, ROA, Noriel, entre otros.</description>
+<author>Adrián Cavilla</author>
+<category>Nuevos Albumes</category>
+<pubDate>Domingo, 15 Mar 2026</pubDate>
+</item>
+
+<item>
+<title>El Remix de Carita de BB</title>
+<link>https://musicarodriguez.com/remix-carita-de-bb</link>
+<description>Este 6 de marzo Chiche Nieto sacó el Remix de su tema "Carita de BB" con Rvfv, l0rna, El Bugg, MARCE y Dlomalo</description>
+<author>Miguel Torres</author>
+<category>Nuevos Singles</category>
+<pubDate>Sábado, 7 Mar 2026</pubDate>
+</item>
+
+</channel>
+
+</rss>
